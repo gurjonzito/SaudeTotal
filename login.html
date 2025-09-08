@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área Médica - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/doctor.ico" type="image/x-icon">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <h1>Acesso Médico</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="usuario">CRM:</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Digite seu CRM" required>
+            </div>
+            <div class="form-group">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <!-- Checkbox de lembrar CRM -->
+            <div class="form-group remember-me">
+                <input type="checkbox" id="rememberMe">
+                <label for="rememberMe">Lembrar meu CRM</label>
+            </div>
+
+            <button type="submit" class="login-button">Acessar</button>
+
+            <!-- Área para mensagens de erro -->
+            <p id="error-message" style="color: red; margin-top: 10px;"></p>
+        </form>
+    </div>
+
+    <!-- Importa o JS do login -->
+    <script src="js/login.js"></script>
+</body>
+</html>
